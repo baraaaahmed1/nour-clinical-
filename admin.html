@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة التحكم | Noor Clinical Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-line" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wordmark">
+        <span data-i18n="brandName">نور كلينيكال</span>
+      </a>
+
+      <div class="header-controls">
+        <button type="button" class="lang-btn" id="langToggle" aria-label="Toggle language">
+          <span id="langLabel">EN</span>
+        </button>
+        <a href="index.html" class="btn btn-sm" data-i18n="backToSite">العودة للموقع</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="container">
+      <div class="admin-top-bar">
+        <div>
+          <span class="eyebrow-tag" data-i18n="adminEyebrow">إدارة التشغيل والأوتوميشن</span>
+          <h1 data-i18n="adminHeading">جدول الحجوزات وحالات المواعيد</h1>
+          <p data-i18n="adminSubheading">
+            متابعة طلبات الحجز، أتمتة تأكيد المعلّق، وتصدير السجلات بصيغة JSON أو CSV.
+          </p>
+        </div>
+
+        <div class="admin-actions-row">
+          <button type="button" class="btn btn-primary" id="autoConfirmBtn" data-i18n="btnAutoConfirm">
+            أتمتة تأكيد المعلّق
+          </button>
+          <button type="button" class="btn btn-secondary" id="exportJsonBtn" data-i18n="btnExportJson">
+            تصدير JSON
+          </button>
+          <button type="button" class="btn btn-secondary" id="exportCsvBtn" data-i18n="btnExportCsv">
+            تصدير CSV
+          </button>
+          <button type="button" class="btn btn-secondary" id="addSampleBtn" data-i18n="btnAddSample">
+            + حجز تجريبي
+          </button>
+          <button type="button" class="btn btn-secondary" id="resetDemoBtn" data-i18n="btnResetDemo">
+            استعادة الافتراضي
+          </button>
+        </div>
+      </div>
+
+      <section class="stats-strip" aria-label="Booking Statistics">
+        <div class="stat-card">
+          <span data-i18n="statTotal">إجمالي الحجوزات</span>
+          <strong id="statTotalVal">0</strong>
+        </div>
+        <div class="stat-card">
+          <span data-i18n="statPending">قيد المراجعة</span>
+          <strong id="statPendingVal">0</strong>
+        </div>
+        <div class="stat-card">
+          <span data-i18n="statConfirmed">مؤكدة</span>
+          <strong id="statConfirmedVal">0</strong>
+        </div>
+        <div class="stat-card">
+          <span data-i18n="statCompleted">مكتملة</span>
+          <strong id="statCompletedVal">0</strong>
+        </div>
+      </section>
+
+      <section class="toolbar-panel" aria-label="Search and Filter Bookings">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-field"
+          data-placeholder-key="searchPh"
+          placeholder="ابحث بالاسم، رقم الهاتف، أو الكود..."
+        />
+
+        <div class="filter-pills" role="group" aria-label="Status Filters">
+          <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="fltAll">
+            الكل
+          </button>
+          <button type="button" class="filter-btn" data-filter="pending" data-i18n="stPending">
+            قيد المراجعة
+          </button>
+          <button type="button" class="filter-btn" data-filter="confirmed" data-i18n="stConfirmed">
+            مؤكد
+          </button>
+          <button type="button" class="filter-btn" data-filter="completed" data-i18n="stCompleted">
+            مكتمل
+          </button>
+          <button type="button" class="filter-btn" data-filter="cancelled" data-i18n="stCancelled">
+            ملغي
+          </button>
+        </div>
+      </section>
+
+      <section class="table-card" aria-label="Bookings Table">
+        <div class="table-scroll">
+          <table class="bookings-table">
+            <thead>
+              <tr>
+                <th data-i18n="colRef">الكود</th>
+                <th data-i18n="colPatient">المراجع</th>
+                <th data-i18n="colPhone">الهاتف</th>
+                <th data-i18n="colService">الخدمة</th>
+                <th data-i18n="colDateTime">التاريخ والفترة</th>
+                <th data-i18n="colStatus">الحالة</th>
+                <th data-i18n="colActions">إدارة</th>
+              </tr>
+            </thead>
+            <tbody id="bookingsTableBody"></tbody>
+          </table>
+        </div>
+        <div id="emptyState" class="empty-state" style="display: none;" data-i18n="emptyBookings">
+          لا توجد حجوزات مطابقة للبحث أو الفلترة الحالية.
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="brandName">نور كلينيكال</span>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="backToSite">العودة للموقع</a>
+        <a href="index.html#booking" data-i18n="navBooking">حجز موعد</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>

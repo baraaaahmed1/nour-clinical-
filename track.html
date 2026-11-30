@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>متابعة الطلب | Noor Clinical</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-line" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wordmark">
+        <span data-i18n="brandName">نور كلينيكال</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="index.html#services" data-i18n="navServices">الخدمات</a>
+        <a href="index.html#booking" data-i18n="navBooking">حجز موعد</a>
+        <a href="track.html" data-i18n="navTrack">متابعة الطلب</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="lang-btn" id="langToggle" aria-label="Toggle language">
+          <span id="langLabel">EN</span>
+        </button>
+        <a href="admin.html" class="btn btn-sm" data-i18n="navAdmin">لوحة التحكم</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="narrow-container">
+      <div class="admin-top-bar">
+        <div>
+          <span class="eyebrow-tag" data-i18n="trackEyebrow">بوابة استعلام المراجعين</span>
+          <h1 data-i18n="trackHeading">متابعة حالة طلب الحجز</h1>
+          <p data-i18n="trackSubheading">
+            أدخل الرقم المرجعي الخاص بحجزك للاطلاع على الحالة الحالية وموعد الجلسة.
+          </p>
+        </div>
+      </div>
+
+      <form id="trackForm" class="booking-form" novalidate>
+        <div class="field">
+          <label for="trackingCodeInput" data-i18n="lblTrackCode">الرقم المرجعي</label>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <input
+              type="text"
+              id="trackingCodeInput"
+              data-placeholder-key="phTrackCode"
+              placeholder="مثال: OMR-4821"
+              style="flex: 1 1 220px; text-transform: uppercase;"
+              required
+            />
+            <button type="submit" class="btn btn-primary" data-i18n="btnTrackSearch">
+              استعلام الآن
+            </button>
+          </div>
+          <small style="color: var(--ink-subtle); font-weight: 600; margin-top: 4px;" data-i18n="keepCodeNote">
+            تنبيه: يجب الاحتفاظ بالرقم المرجعي لمتابعة حالة طلبك في أي وقت.
+          </small>
+        </div>
+
+        <div class="automation-bar" style="margin-top: 16px;">
+          <span style="font-size: 0.84rem; font-weight: 700; color: var(--ink-muted);" data-i18n="sampleCodesLbl">
+            أرقام تجريبية سريعة:
+          </span>
+          <div id="sampleCodesRow" style="display: flex; flex-wrap: wrap; gap: 8px;"></div>
+        </div>
+
+        <div id="trackResultBox" style="margin-top: 20px;"></div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="brandName">نور كلينيكال</span>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="backToSite">العودة للموقع</a>
+        <a href="index.html#booking" data-i18n="navBooking">حجز موعد</a>
+        <a href="admin.html" data-i18n="navAdmin">لوحة التحكم</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="track.js"></script>
+</body>
+</html>

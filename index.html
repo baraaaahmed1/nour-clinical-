@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نور كلينيكال | Noor Clinical</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-line" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-wordmark">
+        <span data-i18n="brandName">نور كلينيكال</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#services" data-i18n="navServices">الخدمات</a>
+        <a href="#stack" data-i18n="navStack">التقنيات</a>
+        <a href="#workflow" data-i18n="navFlow">الأوتوميشن</a>
+        <a href="#booking" data-i18n="navBooking">حجز موعد</a>
+        <a href="track.html" data-i18n="navTrack">متابعة الطلب</a>
+        <a href="#faq" data-i18n="navFaq">الأسئلة</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="lang-btn" id="langToggle" aria-label="Toggle language">
+          <span id="langLabel">EN</span>
+        </button>
+        <a href="admin.html" class="btn btn-sm" data-i18n="navAdmin">لوحة التحكم</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy anim-enter">
+          <span class="eyebrow-tag" data-i18n="heroBadge">حجز المواعيد وإدارة التشغيل</span>
+          <h1 data-i18n="heroTitle">نظام حجز مواعيد متكامل مع أوتوميشن وتبديل فوري للغة</h1>
+          <p data-i18n="heroDesc">
+            منصة عملية لحجز المواعيد وإدارة الطلبات، مبنية بهيكلة قابلة للربط مع PHP أو React أو Python، مع أتمتة لتوزيع الفترات وتصدير البيانات.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary" data-i18n="heroCta">احجز موعداً الآن</a>
+            <a href="#stack" class="btn btn-secondary" data-i18n="heroSecCta">التقنيات والربط</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong data-i18n="m1Val">أوتوميشن فوري</strong>
+              <span data-i18n="m1Lbl">معاينة حية وتوليد كود تلقائي</span>
+            </div>
+            <div class="highlight-item">
+              <strong data-i18n="m2Val">AR / EN</strong>
+              <span data-i18n="m2Lbl">عربي وإنجليزي RTL / LTR</span>
+            </div>
+            <div class="highlight-item">
+              <strong data-i18n="m3Val">PHP • React • Python</strong>
+              <span data-i18n="m3Lbl">جاهز للتكامل مع الأنظمة</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="schedule-card anim-enter anim-delay-1" aria-label="Working Hours">
+          <div class="schedule-head">
+            <h2 data-i18n="hoursTitle">مواعيد العمل</h2>
+            <span class="status-label" data-i18n="liveTag">مفتوح</span>
+          </div>
+
+          <ul class="hours-list">
+            <li>
+              <span data-i18n="day1">السبت – الأربعاء</span>
+              <strong data-i18n="time1">10:00 ص – 10:00 م</strong>
+            </li>
+            <li>
+              <span data-i18n="day2">الخميس</span>
+              <strong data-i18n="time2">12:00 م – 8:00 م</strong>
+            </li>
+            <li>
+              <span data-i18n="day3">الجمعة</span>
+              <strong data-i18n="time3">عطلة أسبوعية</strong>
+            </li>
+          </ul>
+
+          <div class="auto-preview-box">
+            <small data-i18n="autoRuleLbl">قاعدة الأوتوميشن النشطة</small>
+            <strong data-i18n="autoRuleVal">تعيين الحالة تلقائياً إلى «قيد المراجعة» مع رقم مرجعي فوري</strong>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="section-wrap">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="srvTitle">الخدمات والمسارات</h2>
+          <p data-i18n="srvDesc">اختر الخدمة المناسبة ليتم تعبئتها تلقائياً في نموذج الحجز</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-dur" data-i18n="srv1Dur">30 دقيقة</span>
+            </div>
+            <h3 data-i18n="srv1Name">التقييم والكشف الأولي</h3>
+            <p data-i18n="srv1Text">فحص شامل للحالة وتحديد خطة المتابعة المناسبة بدقة.</p>
+            <button
+              type="button"
+              class="select-btn"
+              data-service-value="التقييم والكشف الأولي"
+              data-i18n="pickSrv"
+            >
+              اختيار المسار
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <span class="service-dur" data-i18n="srv2Dur">20 دقيقة</span>
+            </div>
+            <h3 data-i18n="srv2Name">المتابعة الدورية ومراجعة النتائج</h3>
+            <p data-i18n="srv2Text">مراجعة التحاليل والتقارير وتحديث خطة المتابعة بشكل منظم.</p>
+            <button
+              type="button"
+              class="select-btn"
+              data-service-value="المتابعة الدورية ومراجعة النتائج"
+              data-i18n="pickSrv"
+            >
+              اختيار المسار
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-dur" data-i18n="srv3Dur">عن بُعد</span>
+            </div>
+            <h3 data-i18n="srv3Name">الاستشارة الطبية عن بُعد</h3>
+            <p data-i18n="srv3Text">جلسة استشارية أونلاين مع تسجيل فوري للطلب في جدول المواعيد.</p>
+            <button
+              type="button"
+              class="select-btn"
+              data-service-value="الاستشارة الطبية عن بُعد"
+              data-i18n="pickSrv"
+            >
+              اختيار المسار
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section-wrap section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="stackTitle">بيئات الربط والتكامل</h2>
+          <p data-i18n="stackDesc">هيكلة مرنة تتوافق مع مسارات العمل في PHP وReact وPython</p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="stack-card">
+            <span class="stack-badge">PHP</span>
+            <h3 data-i18n="phpTitle">تكامل الخوادم وقواعد البيانات</h3>
+            <p data-i18n="phpDesc">ربط نموذج الحجز ولوحة التحكم مع نقاط نهاية PHP وMySQL لتخزين المواعيد وإرسال التنبيهات.</p>
+          </article>
+
+          <article class="stack-card">
+            <span class="stack-badge">React</span>
+            <h3 data-i18n="reactTitle">مكونات واجهة تفاعلية</h3>
+            <p data-i18n="reactDesc">قابلية تحويل البطاقات والنماذج وجداول الحالة إلى مكونات React قابلة لإعادة الاستخدام وإدارة الحالة.</p>
+          </article>
+
+          <article class="stack-card">
+            <span class="stack-badge">Python</span>
+            <h3 data-i18n="pyTitle">أتمتة الجدولة والمعالجة</h3>
+            <p data-i18n="pyDesc">ربط السجلات بخدمات Python أو FastAPI/Flask لأتمتة التقارير اليومية وتصفية المواعيد وتصدير البيانات.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow" class="section-wrap">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="flowTitle">خطوات الأوتوميشن والحجز</h2>
+          <p data-i18n="flowDesc">تدفق تلقائي يقلل الإدخال اليدوي ويربط العميل بلوحة الإدارة</p>
+        </div>
+
+        <div class="flow-card">
+          <div class="flow-steps">
+            <div class="flow-step">
+              <strong data-i18n="step1Title">1. تعبئة تلقائية للخدمة</strong>
+              <span data-i18n="step1Desc">اختيار المسار يملأ الحقل تلقائياً ويوجهك لنموذج الحجز.</span>
+            </div>
+            <div class="flow-step">
+              <strong data-i18n="step2Title">2. توليد كود وتخزين فوري</strong>
+              <span data-i18n="step2Desc">إنشاء رقم مرجعي تلقائي وحفظ الطلب مباشرة في السجل.</span>
+            </div>
+            <div class="flow-step">
+              <strong data-i18n="step3Title">3. متابعة وتصدير البيانات</strong>
+              <span data-i18n="step3Desc">تحديث الحالات وتصدير السجلات بصيغة JSON أو CSV من الأدمن.</span>
+            </div>
+          </div>
+
+          <div class="flow-track" aria-hidden="true">
+            <div class="flow-runner"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="section-wrap section-alt">
+      <div class="narrow-container">
+        <div class="section-head">
+          <h2 data-i18n="bookTitle">حجز موعد جديد</h2>
+          <p data-i18n="bookDesc">أدخل بياناتك ليتم تسجيل الحجز تلقائياً داخل لوحة التحكم</p>
+        </div>
+
+        <form id="bookingForm" class="booking-form" novalidate>
+          <div class="live-summary-strip" style="grid-template-columns: repeat(3, minmax(0, 1fr));" aria-label="Live Booking Preview">
+            <div class="summary-cell">
+              <small data-i18n="sumNameLbl">المراجع</small>
+              <strong id="sumNameVal" data-i18n="sumEmpty">—</strong>
+            </div>
+            <div class="summary-cell">
+              <small data-i18n="sumSrvLbl">الخدمة</small>
+              <strong id="sumSrvVal" data-i18n="sumEmpty">—</strong>
+            </div>
+            <div class="summary-cell">
+              <small data-i18n="sumDateLbl">الموعد</small>
+              <strong id="sumDateVal" data-i18n="sumEmpty">—</strong>
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="patientName" data-i18n="lblName">الاسم الكامل</label>
+              <input
+                type="text"
+                id="patientName"
+                name="patientName"
+                data-placeholder-key="phName"
+                placeholder="اكتب الاسم الكامل"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="patientPhone" data-i18n="lblPhone">رقم الهاتف</label>
+              <input
+                type="tel"
+                id="patientPhone"
+                name="patientPhone"
+                data-placeholder-key="phPhone"
+                placeholder="01xxxxxxxxx"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <label for="serviceSelect" data-i18n="lblService">نوع الخدمة</label>
+              <select id="serviceSelect" name="service" required>
+                <option value="" data-i18n="optService">اختر الخدمة المطلوبة</option>
+                <option value="التقييم والكشف الأولي" data-i18n="srv1Name">التقييم والكشف الأولي</option>
+                <option value="المتابعة الدورية ومراجعة النتائج" data-i18n="srv2Name">المتابعة الدورية ومراجعة النتائج</option>
+                <option value="الاستشارة الطبية عن بُعد" data-i18n="srv3Name">الاستشارة الطبية عن بُعد</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="appointmentDate" data-i18n="lblDate">تاريخ الموعد</label>
+              <input type="date" id="appointmentDate" name="date" required />
+            </div>
+
+            <div class="field">
+              <label for="appointmentSlot" data-i18n="lblSlot">الفترة الزمنية</label>
+              <select id="appointmentSlot" name="slot" required>
+                <option value="" data-i18n="optSlot">اختر الفترة المناسبة</option>
+                <option value="10:00 AM - 01:00 PM" data-i18n="slot1">الصباحية (10:00 ص – 01:00 م)</option>
+                <option value="01:00 PM - 05:00 PM" data-i18n="slot2">الظهيرة (01:00 م – 05:00 م)</option>
+                <option value="05:00 PM - 10:00 PM" data-i18n="slot3">المسائية (05:00 م – 10:00 م)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="bookingNotes" data-i18n="lblNotes">ملاحظات إضافية</label>
+              <input
+                type="text"
+                id="bookingNotes"
+                name="notes"
+                data-placeholder-key="phNotes"
+                placeholder="ملاحظات اختيارية"
+              />
+            </div>
+          </div>
+
+          <div class="automation-bar">
+            <label class="auto-check">
+              <input type="checkbox" id="autoAssignDateBtn" checked />
+              <span data-i18n="autoDateLbl">تعبئة أقرب تاريخ متاح تلقائياً عند تركه فارغاً</span>
+            </label>
+
+            <button type="button" class="quick-fill-btn" id="quickFillBtn" data-i18n="btnQuickFill">
+              تعبئة تجريبية سريعة
+            </button>
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn btn-primary" data-i18n="btnSubmit">إرسال طلب الحجز</button>
+            <a href="admin.html" class="inline-link" data-i18n="goAdmin">عرض الحجوزات في لوحة التحكم</a>
+          </div>
+
+          <div id="formFeedback" class="feedback-box" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="section-wrap">
+      <div class="narrow-container">
+        <div class="section-head">
+          <h2 data-i18n="faqTitle">الأسئلة الشائعة</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="q1">كيف يتم حفظ ومتابعة طلبات الحجز؟</span>
+              <span class="faq-sign">+</span>
+            </button>
+            <div class="faq-panel">
+              <p data-i18n="a1">يُسجل كل طلب برقم مرجعي ويظهر فوراً في لوحة التحكم لتحديث حالته أو البحث عنه أو تصديره.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="q2">كيف يمكن ربط النظام بـ PHP أو React أو Python؟</span>
+              <span class="faq-sign">+</span>
+            </button>
+            <div class="faq-panel">
+              <p data-i18n="a2">كل حجز يُحفظ ككائن بيانات واضح يمكن تصديره كـ JSON أو CSV أو إرساله مباشرة إلى واجهة React أو خادم PHP أو خدمة Python.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="brandName">نور كلينيكال</span>
+      <div class="footer-links">
+        <a href="#services" data-i18n="navServices">الخدمات</a>
+        <a href="#stack" data-i18n="navStack">التقنيات</a>
+        <a href="#booking" data-i18n="navBooking">حجز موعد</a>
+        <a href="track.html" data-i18n="navTrack">متابعة الطلب</a>
+        <a href="admin.html" data-i18n="navAdmin">لوحة التحكم</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
